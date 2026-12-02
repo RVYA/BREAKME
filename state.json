@@ -1,5 +1,5 @@
 {
-  "hash": "6a85b6f93affea74dfea2d5b6f70119ed506111b8ea7b3aaad461deb93690156",
+  "hash": "4eefe54a5a20f2ba6a19d2055d8358b7199e7f2aa9269d9aaae7b437418ee94f",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -415,7 +415,7 @@
         "index": 58,
         "shape": "Biscuit",
         "variant": "Amber",
-        "currentHp": 3,
+        "currentHp": 1,
         "maxHp": 5
       },
       {
