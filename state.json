@@ -1,5 +1,5 @@
 {
-  "hash": "d630168523254ec26fc7542c6ee68610fc6f5996758881f58a9ec6d8621883d3",
+  "hash": "0f751a4a3ab7d575e15d4fa4471959738f3766d85c8153213e62e664f23be476",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -422,7 +422,7 @@
         "index": 59,
         "shape": "Shield",
         "variant": "Dirt",
-        "currentHp": 3,
+        "currentHp": 1,
         "maxHp": 14
       },
       {
