@@ -1,5 +1,5 @@
 {
-  "hash": "2fed3a19cfbf180da15a5acfe978b713696295882ef31137fdc85d615129c04e",
+  "hash": "aa57fa859b8c18c2a092d60686d8c45e8faa22cb91182cb9f23fe8e168028ff7",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -441,7 +441,7 @@
         "index": 62,
         "shape": "Chipped",
         "variant": "Terracotta",
-        "currentHp": 4,
+        "currentHp": 2,
         "maxHp": 4
       },
       {
