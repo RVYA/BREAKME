@@ -1,5 +1,5 @@
 {
-  "hash": "aa57fa859b8c18c2a092d60686d8c45e8faa22cb91182cb9f23fe8e168028ff7",
+  "hash": "9c685943450b2e6b051654607c4c63d159ca12be2cf11421c034962c8c99fc01",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -8,8 +8,8 @@
     },
     "progress": {
       "chunkIndex": 4,
-      "tileIndex": 62,
-      "totalTilesBroken": 510
+      "tileIndex": 63,
+      "totalTilesBroken": 511
     },
     "activity": {
       "currentStreak": 1,
@@ -441,7 +441,7 @@
         "index": 62,
         "shape": "Chipped",
         "variant": "Terracotta",
-        "currentHp": 2,
+        "currentHp": 0,
         "maxHp": 4
       },
       {
