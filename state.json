@@ -1,5 +1,5 @@
 {
-  "hash": "752b531b9b8a44a56ec2ef87de88a216b0c5c29e2392916c124a25f3a2c8be9e",
+  "hash": "515c8b4c40a264085dca9e366f078387ae45e0f82eb6f7dac74bcb1df92b62a5",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -448,7 +448,7 @@
         "index": 63,
         "shape": "Tulip",
         "variant": "Terracotta",
-        "currentHp": 5,
+        "currentHp": 3,
         "maxHp": 7
       },
       {
