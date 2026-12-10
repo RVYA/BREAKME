@@ -1,5 +1,5 @@
 {
-  "hash": "925c28b69e9d224c632119b0e9b12e0248f5f67547e7e85e866e820e1aebec5f",
+  "hash": "b7b158eda6f0cff1fb6dec409a978f6321094f23186b1bbf4b1c64c5a33f1a48",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -455,7 +455,7 @@
         "index": 64,
         "shape": "Biscuit",
         "variant": "Sandstone",
-        "currentHp": 3,
+        "currentHp": 1,
         "maxHp": 4
       },
       {
