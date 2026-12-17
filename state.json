@@ -1,5 +1,5 @@
 {
-  "hash": "628f6f8ebe3dd5d9ce20a89e4c1f9e80686eb5f2baf7c2b9057d6ca50a444449",
+  "hash": "bf78ad06d3542d2af7c32a29a20f5a214cdef53294e3ea359a14f88c5c0e8b3f",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -494,7 +494,7 @@
         "index": 70,
         "shape": "Tree",
         "effect": "Levitating",
-        "currentHp": 3,
+        "currentHp": 1,
         "maxHp": 9
       },
       {
