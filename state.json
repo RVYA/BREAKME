@@ -1,5 +1,5 @@
 {
-  "hash": "5730a6036ba69a5fc7f901d771b7c7caeed168fa1b45c94efd66a6f951a184d9",
+  "hash": "2e69f5775bfe18c76703fc6daf7a5cd702fd8b9e69d5d7ea0c29a00f0d2a9bea",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -8,8 +8,8 @@
     },
     "progress": {
       "chunkIndex": 4,
-      "tileIndex": 72,
-      "totalTilesBroken": 520
+      "tileIndex": 73,
+      "totalTilesBroken": 521
     },
     "activity": {
       "currentStreak": 1,
@@ -507,7 +507,7 @@
         "index": 72,
         "shape": "Half",
         "variant": "Candy",
-        "currentHp": 2,
+        "currentHp": 0,
         "maxHp": 2
       },
       {
