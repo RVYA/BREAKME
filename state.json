@@ -1,5 +1,5 @@
 {
-  "hash": "522babb2235fbf858ccf0b44a1dce0814aa1a9e4ab9eb801e212991ba3366aa6",
+  "hash": "c07040e22d548ba145c92d0b4318057327fa0a68805a49ea01b4ed39748dd326",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -521,7 +521,7 @@
         "index": 74,
         "shape": "Half",
         "variant": "Wood",
-        "currentHp": 3,
+        "currentHp": 2,
         "maxHp": 3
       },
       {
