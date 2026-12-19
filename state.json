@@ -1,5 +1,5 @@
 {
-  "hash": "2e69f5775bfe18c76703fc6daf7a5cd702fd8b9e69d5d7ea0c29a00f0d2a9bea",
+  "hash": "0846fd00a584642aaee4f5abe6de7a02dd6c1cf9507a9ec3d7a45d5f6e7f4c7c",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -514,7 +514,7 @@
         "index": 73,
         "shape": "Chipped",
         "variant": "Moss",
-        "currentHp": 4,
+        "currentHp": 2,
         "maxHp": 4
       },
       {
